@@ -13,10 +13,10 @@ Add **NOLOCK** directive.
 Open the class,
 Go to the action, btnEnregistrer_Click for example.
 Add this lines after the `On error Goto errsub` instruction.
-`        If Not isAuthentifie Then`
-           `Authentification`
-            `If Not isAuthentifie Then Exit Sub`
-        `End If`
+`        If Not isAuthentifie Then
+           Authentification
+           If Not isAuthentifie Then Exit Sub
+         End If`
 
 ## I want to be able to permanently lock some records.
 Add a YES/NO column in your source table, (The name does not matter).

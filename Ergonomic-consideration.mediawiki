@@ -8,10 +8,12 @@ The Modify button is hidden and the Save button is visible.
 
 ===Clic on Next, Previous, Close, New, Copy===
 If the record is being edited. A message say "Voulez-vous enregistrer ... ?"
- If the user selected No, the cancel action is invoked.
- If user select Yes the Save action is invoked and the action continues.
+If the user selected No, the cancel action is invoked.
+If user select Yes the Save action is invoked and the action continues.
 If the record isn't edited, the action continues. 
  
 ===Clic on Save===
 The save action is invoked, all control is locked (Except NOLOCK), the Modify button is visible and Save is hidden.
 
+===Clic on Delete/Copy===
+A message ask confirm action.

@@ -22,15 +22,15 @@
 Add a YES/NO column in your source table, (The name does not matter).
 Add the linked control.
 On Current form event add this instruction.
-    mButtonNav.fVerrouiller = Me.MyLockControl.value`
+    mButtonNav.fVerrouiller = Me.MyLockControl.value
 When the user has chosen true, the record will be locked.
 Only an action on the value can make the form again editable.   
 
 ==I want to invoke an action programmatically and / or from outside the form.==
 Inside 
-    mbuttonNav.Creer`
+    mbuttonNav.Creer
 Outside
-    form_my_form_name.mbuttonnav.Creer`
+    form_my_form_name.mbuttonnav.Creer
 
 * Creer = Create = Press on New button.
 * Modifier = Update = Press on Update button.

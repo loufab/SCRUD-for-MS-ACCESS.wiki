@@ -6,8 +6,10 @@
 ==I do not want a control of my form to be locked.==
 * Open your form in create mode.
 * Select your control,
-* Go to Tag property,
-* Add **NOLOCK** directive.
+* Go to '''Tag''' property,
+* Add '''NOLOCK''' directive.
+This directive can be applied to all controls that have the Lock property.
+When use this directive on a sub-form, the lock is herited at this controls.
 
 ==How to add authentification option in an action.==
 * Open the class,
